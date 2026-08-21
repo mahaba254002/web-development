@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- 1. Technical Baseline -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mahaba Salim Web Developer">
+
+    <!-- 2. Real Estate Tailored SEO -->
+    <title>Thomas Larson Group | Modern & Luxury Real Estate Agency</title>
+    <meta name="description"
+        content="Let us help you make the move. Thomas Larson Group offers expert real estate services, luxury home listings, and modern property solutions tailored to you.">
+    <link rel="canonical" href="https://example.com">
+
+    <!-- 3. Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Thomas Larson Group | Modern & Luxury Real Estate Agency">
+    <meta property="og:description"
+        content="Let us help you make the move. Thomas Larson Group offers expert real estate services, luxury home listings, and modern property solutions tailored to you.">
+    <meta property="og:url" content="https://example.com">
+    <!-- NOTE: replace with a real absolute image URL (1200x630 recommended) before launch -->
+    <meta property="og:image" content="https://example.com/images/og-cover.jpg">
+
+    <!-- 4. Typography and Stylesheets -->
+    <!-- Fixed: was googleapis.com / gstatic.com (unresolvable). Must be fonts.* subdomains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Teachers:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Restored: header/nav was missing entirely (closing tag existed with no opener) -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="header-brand">Thomas Larson Group</a>
+            <nav class="main-nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav-list" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <ul id="main-nav-list" class="nav-list">
+                    <li><a href="#featured-listings">Listings</a></li>
+                    <li><a href="#house-for-lease">Leasing</a></li>
+                    <li><a href="#client-review">Reviews</a></li>
+                    <li><a href="#contact-us">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-label="Welcome to Thomas Larson Group">
+            <div class="hero-content">
+                <h1 class="hero-headline">Let us help you<br>make the move.</h1>
+                <div class="hero-action-panel">
+                    <a href="#contact-us" class="btn btn-outline">List Your Home</a>
+                    <a href="#featured-listings" class="btn btn-outline">Buy A Home</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="get-started">
+                <div class="get-started-img-wrapper">
+                    <img src="./images/real-estate-agent.jpg" alt="Smiling real estate agent welcoming clients">
+                </div>
+                <div class="get-started-content">
+                    <p class="get-started-description">We have what it takes to<br>get you the best deal for<br>your ideal home.</p>
+                    <a href="#featured-listings" class="btn btn-primary">Get Started</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlight Property Presentation -->
+        <section>
+            <div class="highlight-wrapper">
+                <div class="highlight-content">
+                    <img src="./images/house1.jpg" alt="Stunning exterior architecture view of Milena Grove luxury estate">
+                    <address class="property-address">14 Milena Grove</address>
+                    <p class="tagline">House For Sale</p>
+                    <p class="property-specs">
+                        <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                        <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                        <span><i class="fa-solid fa-car"></i> 2 Cars</span>
+                    </p>
+                </div>
+                <div class="house-design">
+                    <img src="./images/2d-design.png" alt="Detailed close-up showing architectural design work and layout details">
+                </div>
+            </div>
+        </section>
+
+        <section id="featured-listings" class="section-grid">
+            <h2 class="grid-title">Featured Listings</h2>
+            <div class="grid-container">
+
+                <article class="listing-card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/house2.jpg" alt="Modern double-story brick suburban house for rent">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">House For Rent</p>
+                        <address>234 Talensville Lane</address>
+                        <div class="property-specs">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-car"></i> 2 Cars</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/minimalistic villa.jpg" alt="Contemporary minimalist white villa featuring expansive glass panels">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">House For Rent</p>
+                        <address>56 Goulcrest Drive</address>
+                        <div class="property-specs">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-car"></i> 2 Cars</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/facade estate.jpg" alt="Luxury wood paneled facade estate home surrounded by trees">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">House For Rent</p>
+                        <address>7 Walderlane Hill</address>
+                        <div class="property-specs">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-car"></i> 2 Cars</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section id="house-for-lease" class="section-grid section-lease-bg">
+            <h2 class="grid-title">Available For Lease</h2>
+            <div class="grid-container">
+
+                <!-- Lease Card 1 -->
+                <article class="listing-card lease-card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/villa.jpg" alt="Front elevation perspective of luxury 88 Grayervine rental house">
+                        <span class="accessibility-badge">Wheelchair Accessible</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">House For Lease</p>
+                        <address>88 Grayervine Hill</address>
+                        <div class="property-specs">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-car"></i> 2 Cars</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Lease Card 2 -->
+                <article class="listing-card lease-card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/front-elevation.jpg" alt="Symmetric front brick entrance architectural view of 901 Vinestone property">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">House For Lease</p>
+                        <address>901 Vinestone Drive</address>
+                        <div class="property-specs">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-car"></i> 2 Cars</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Lease Card 3 -->
+                <article class="listing-card lease-card">
+                    <div class="card-img-wrapper">
+                        <img src="./images/pool-house.jpg" alt="Bright and spacious residential townhouse framework located at 1203 S. Milenna avenue">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">House For Lease</p>
+                        <address>1203 S. Milenna Avenue</address>
+                        <div class="property-specs">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-car"></i> 2 Cars</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="client-review" class="section-testimonials">
+            <h2 class="testimonial-title">Client Reviews</h2>
+            <div class="testimonial-container">
+
+                <!-- Column 1 -->
+                <article class="testimonial-card">
+                    <div class="author-profile">
+                        <img src="./images/alice-xavier.jpg" alt="Alice Xavier portrait" class="profile-pic">
+                        <cite class="review-author">Alice Xavier<br><span>First-Time Buyer</span></cite>
+                    </div>
+                    <blockquote class="testimonial-block">
+                        <p class="review-text">Thomas Larson Group made our home buying experience seamless and enjoyable. Their expertise and dedication are unmatched!</p>
+                    </blockquote>
+                </article>
+
+                <!-- Column 2 -->
+                <article class="testimonial-card">
+                    <div class="author-profile">
+                        <img src="./images/robert-miller.jpg" alt="Robert Miller portrait" class="profile-pic">
+                        <cite class="review-author">Robert Miller<br><span>Property Seller</span></cite>
+                    </div>
+                    <blockquote class="testimonial-block">
+                        <p class="review-text">Selling our luxury estate property through their team was an absolute masterclass in marketing and clear professional communication.</p>
+                    </blockquote>
+                </article>
+
+                <!-- Column 3 -->
+                <article class="testimonial-card">
+                    <div class="author-profile">
+                        <img src="./images/mayara-caroline.jpg" alt="Mayara Caroline portrait" class="profile-pic">
+                        <cite class="review-author">Mayara Caroline<br><span>Property Investor</span></cite>
+                    </div>
+                    <blockquote class="testimonial-block">
+                        <p class="review-text">Incredibly savvy advisors. They sourced exclusive off-market listings that perfectly aligned with our investment portfolio parameters.</p>
+                    </blockquote>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact-us" class="site-footer">
+        <div class="footer-boxes-panel">
+            <div class="footer-content-wrapper">
+                <div class="footer-top-row">
+                    <div class="footer-box">
+                        <h3>Contact Us</h3>
+                        <address>125 California St.<br>San Francisco, CA 94111</address>
+                        <p class="footer-phone"><a href="tel:+14155550198">(415) 555-0198</a></p>
+                        <p class="footer-email"><a href="mailto:thomas.larson@estate.com">thomas.larson@estate.com</a></p>
+                    </div>
+
+                    <div class="footer-box">
+                        <h3>Office Hours</h3>
+                        <p>Monday to Friday<br><span>9:00 am to 6:00 pm</span></p>
+                        <p>Saturday<br><span>9:00 am to 12 noon</span></p>
+                        <p class="sunday-note">Sunday by appointment only.</p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom-row">
+                    <div class="footer-get-in-touch">
+                        <h3>Get In Touch</h3>
+                    </div>
+                    <div class="footer-social-box">
+                        <nav class="footer-social-icons" aria-label="Social Profiles">
+                            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-graphic-panel">
+            <img src="./images/agents.jpg" alt="Thomas Larson Group real estate agent showcasing modern apartment home to young couple">
+        </div>
+    </footer>
+
+    <script>
+        // Minimal mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navList = document.querySelector('.nav-list');
+        if (navToggle && navList) {
+            navToggle.addEventListener('click', () => {
+                const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', String(!expanded));
+                navList.classList.toggle('open');
+            });
+        }
+
+        // Header color change over footer
+        const siteHeader = document.querySelector('.site-header');
+        const siteFooter = document.querySelector('.site-footer');
+        if (siteHeader && siteFooter) {
+            window.addEventListener('scroll', () => {
+                const footerRect = siteFooter.getBoundingClientRect();
+                const headerRect = siteHeader.getBoundingClientRect();
+                if (footerRect.top <= headerRect.bottom) {
+                    siteHeader.classList.add('header-over-footer');
+                } else {
+                    siteHeader.classList.remove('header-over-footer');
+                }
+            });
+            // trigger once on load
+            window.dispatchEvent(new Event('scroll'));
+        }
+    </script>
+</body>
+
+</html>
