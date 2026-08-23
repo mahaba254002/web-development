@@ -670,7 +670,7 @@ body {
     }
 
     .site-footer {
-        flex-direction: column;
+        flex-direction: column-reverse;
     }
 
     .footer-boxes-panel {
