@@ -1,0 +1,119 @@
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #ffffff;
+    background-color: #2754fd;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas:
+        "header header header header"
+        "headline headline student-reached school-patnered"
+        "headline headline teachers-trained graduation-lift"
+        "footer footer footer footer";
+    border: 1px solid #000000;
+    margin:1.2rem 1.2rem;
+    min-height: 100vh;
+    @media (max-width: 48em) {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "header"
+            "headline"
+            "student-reached"
+            "school-patnered"
+            "teachers-trained"
+            "graduation-lift"
+            "footer";
+    }
+    
+}
+header {
+    grid-area:header;
+}
+.hero-headline {
+    grid-area:headline;
+    border: 1px solid #ae1c1c;
+}
+.student-reached {
+    grid-area:student-reached;
+    border: 5px solid #10c43d;
+}
+.school-patnered {
+    grid-area:school-patnered;
+    border: 3px solid #a4c6e3;
+}
+.teachers-trained {
+    grid-area:teachers-trained;
+    border: 3px solid #f9a825;
+}
+.graduation-lift {
+    grid-area:graduation-lift;
+}
+
+.site-footer {
+    grid-area:footer;
+}
+
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 2px;
+}
+
+@media (max-width: 48em) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "header"
+            "headline"
+            "student-reached"
+            "school-patnered"
+            "teachers-trained"
+            "graduation-lift"
+            "footer";
+    }
+
+    .hamburger {
+        display: flex; /* show the 3 lines */
+    }
+
+    .nav {
+        display: none; /* hide nav by default on mobile */
+    }
+
+    .nav.open {
+        display: block; /* show when hamburger is clicked */
+    }
+}

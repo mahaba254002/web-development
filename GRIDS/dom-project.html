@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <div>
+            <button class="js-subscribe" type="button"
+                onclick="subscribe()">Subscribe</button>
+        </div>
+        <div class="rock-paper-scissor">
+            <h2>Rock Paper Scissors Game</h2>
+            <div class="game">
+                <button class="js-rock" type="button" onclick="playGame(this)">Rock</button>
+                <button class="js-paper" type="button" onclick="playGame(this)">Paper</button>
+                <button class="js-scissors" type="button"
+                    onclick="playGame(this)" >Scissors</button>
+            </div>
+            <div class="result">
+                <p id="result-text">Welcome to the game!</p>
+                <p id="result-count">Win 0 Lose 0 Draw 0</p>
+            </div>
+            <div class="reset">
+                <button class="js-reset" type="button"
+                    onclick="resetGame()">Reset Game</button>
+            </div>
+        </div>
+        <script>
+            function subscribe() {
+                const subscribeButton=document.querySelector('.js-subscribe');
+                if(subscribeButton.textContent==='Subscribe'){
+                    subscribeButton.innerText='Subscribed';
+                     }
+                else {
+                    subscribeButton.innerText='Subscribe';
+                }
+            }
+            //<!-- Rock Paper Scissors Game -->
+            function computerPlay(){
+                const choices=['Rock','Paper','Scissors'];
+                const randomIndex=Math.random();
+                if (randomIndex<0.34){
+                    return choices[0];
+                }
+                else if(randomIndex<=0.67){
+                    return choices[1];
+                }
+                else{
+                    return choices[2];
+                }   
+                
+            }
+            let winCount=0;
+            let loseCount=0;     
+            let drawCount=0;
+            function resultCount(winCount,loseCount,drawCount){
+                const resultText=document.getElementById('result-text').innerText;
+                const resultCount=document.getElementById('result-count');
+                resultCount.innerText=`Win ${winCount} Lose ${loseCount} Draw ${drawCount}`;                
+            }
+
+            function playGame(buttonClicked){
+                const humanSelection=buttonClicked.innerText;
+                const computerSelection=computerPlay();
+                if (humanSelection===computerSelection){
+                    document.getElementById('result-text').innerText='Draw';
+                    drawCount++;
+                }
+                else if( humanSelection==='Rock' && computerSelection==='Scissors'){
+                    document.getElementById('result-text').innerText='You Win!';
+                    winCount++;
+                }
+                else if(humanSelection==='Paper' && computerSelection==='Rock'){
+                    document.getElementById('result-text').innerText='You Win!';
+                    winCount++;
+                }
+                else if (humanSelection==='Scissors' && computerSelection==='Paper'){
+                    document.getElementById('result-text').innerText='You Win!';
+                    winCount++;
+                }
+                else{
+                    document.getElementById('result-text').innerText='You Lose!';
+                    loseCount++;
+                }
+                resultCount(winCount,loseCount,drawCount);
+            }
+
+            function resetGame(){
+                document.getElementById('result-text').innerText='Welcome to the game!';
+                document.getElementById('result-count').innerText='Win 0 Lose 0 Draw 0';
+                winCount=0;
+                loseCount=0;
+                drawCount=0;
+            }
+    </script>
+    </body>
+</html>

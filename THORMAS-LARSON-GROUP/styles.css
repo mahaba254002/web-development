@@ -120,7 +120,7 @@ body {
     min-height: 100vh;
     min-height: 100svh;
     padding: 3rem 2rem;
-    background-image: url('./images/hero-bg.jpeg');
+    background-image: url('./images/hero-bg.webp');
     background-size: cover;
     background-position: center;
     position: relative;
@@ -670,7 +670,7 @@ body {
     }
 
     .site-footer {
-        flex-direction: column;
+        flex-direction: column-reverse;
     }
 
     .footer-boxes-panel {
@@ -735,7 +735,10 @@ body {
         padding: 2.5rem 1.75rem;
     }
 
-    .footer-top-row,
+    .footer-top-row {
+        gap: 1rem;
+    }
+
     .footer-bottom-row {
         flex-direction: column;
         align-items: flex-start;
